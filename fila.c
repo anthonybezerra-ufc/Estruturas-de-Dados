@@ -1,7 +1,5 @@
 #include <stdio.h>
 #include <stdlib.h>
-#include "fila.h"
-
 
 typedef struct veiculo{
     int codigo;
